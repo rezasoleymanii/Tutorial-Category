@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pnldev.com/back/font/font-awesome/css/all.css">
+    <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,700,900" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css">
+    <title>Document</title>
+    <style>
+        body{
+            width: 100%;
+            margin: 0;
+            direction: rtl;
+            background-color: #001003;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            color: #fff;
+            
+        }
+        video {
+            width: 40%;   
+            border-radius: 10px;
+            box-shadow: 0 0 10px 1px #a3a3a3cc;
+        }
+        .head{}
+        .breadcrumb{
+            padding: 10px;
+            margin: auto;
+            text-align: center;
+            position: relative;
+        }
+        .breadcrumb
+        .breadcrumb-url{
+            direction: rtl;
+            display: flex;
+            padding-top: 0px;
+            padding-bottom: 5px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        .breadcrumb h1{
+            display: inline-block;
+            direction: rtl;
+            width: 217px;
+            margin-bottom: 0;
+        }
+        .title-btn{
+            display: inline-block;
+            direction: rtl;
+            font-size: 17px;
+            padding: 3px;
+            vertical-align: 4px;
+            border-radius: 8px;
+            border: 2px solid;
+
+        }
+        .main-container{
+            padding: 8% 3%;
+        }
+        .text{
+            font-size: 120%;
+        }
+        .icon{
+            content: url(./icon.svg);
+            width: 70%;
+            height: 100%;
+            margin: auto;
+        }
+        .box-list{
+            width: 52%;
+            height: 447px;
+            display: inline-block;
+            float: left;
+            border: 2px solid;
+            background-image: linear-gradient( 100deg,#003008, #001804 );
+            border-radius: 15px;
+            padding: 2px 10px;
+
+            h2{
+                margin: 27px 10px;
+            }
+            p{
+                border: 2px solid;
+                border-radius: 12px;
+                padding: 20px 50px;
+                font-size: 133%;
+            }
+        }
+        .box-title {
+            display: flex;
+            direction: rtl;
+            justify-content: space-around;
+            border-bottom: 2px solid #00ad19;
+            width: 93%;
+            margin-right: 54px;
+        }
+        .title-child{
+            color: #00ad19;
+            margin: 20px 2px 1px 40%;
+        }
+        .box-tabel{
+            display: flex;
+            justify-content: space-between;
+            margin: 33px 50px -20px 34px;
+            width: 89%;
+            border: 2px solid #fff;
+            border-radius: 14px;
+            direction: rtl;
+            font-size: 18px;
+            padding: 0.7% 1.44% 0.7% 3%;
+
+        }
+        .box-tabel span:first-child {
+            color: #00ad19;
+        } 
+        .box-tabel span:nth-child(2) {
+            width: 90%;
+        } 
+
+        .box-tabel span:nth-child(5) {
+            content: url(./icon.svg);
+            width: 30px;
+        }
+        .border{
+            border-bottom: 2px solid #00ad19;
+            width: 93%;
+            margin: 24px 51px 10px 5px;
+        }
+        .box-comments{
+            direction: rtl;
+            border: 2px solid #fff;
+            border-radius: 14px;
+            margin: 20px 50px -20px 34px;
+            width: 93%;
+            background-image: linear-gradient( 100deg,#003008, #001804 );
+
+            p{
+                font-size: 25px;
+                padding-right: 35px;
+            }
+        }
+        .box-end{
+            background-color: black;
+            padding-top: 30px;
+            height: 500px;
+            border-radius: 14px;
+            margin: 31px 43px 20px 43px;
+
+            img{
+                width: 30px;
+                margin: 0px 40px 0px 22px;
+            }
+            .user{
+                border-radius: 9px;
+                padding: 12px 14px 10px 15px;
+                font-size: large;
+                border-color: #3a3939cc;
+                background-color: #3a3939cc;
+            }
+        }
+            .comments{
+                height: 371px;
+                color: #fff;
+                border-color:#3a3939cc ;
+                padding: 16px;
+                width: 93%;
+                border-radius: 14px;
+                margin: 26px 14px 0px 22px;
+                background-color:#3a3939cc ;
+                }
+                svg{
+                    width: 4%;
+                    padding: 65px 65px 65px 0px;
+
+
+                }
+        .box-end2{
+            display: flex;
+            align-items: center;
+        }
+        .comments-user{
+            background-color: black; 
+            color: #fff;
+            border-radius: 10px;
+            padding: 3px;
+            margin: -46px 60px 10px 60px;
+        }
+        .comments-user1{
+            font-size: 28px;
+            padding-right: 20px;
+        }
+        @media (max-width:800px) {
+            .breadcrumb{
+                direction: ltr;
+            }
+            .title-btn{
+                padding: 0px;
+                border-radius: 6px;
+                font-size: 12px;
+            }
+            .breadcrumb h1{
+                width: 20%;
+                font-size: 21px;
+            }
+            .main-container{
+                padding: 20px 0px ;
+            }
+            .main-description{
+                padding: 0;
+                margin-left: 10px;
+            }
+            .box-list{
+                margin: 0px 0px 40px 7px;
+                height: 289px;
+                padding: 0;
+                width: 98%;
+            }
+            .box-list h2{
+                font-size: 19px;
+                margin: 18px;
+            }
+            .box-list p{
+                padding: 10px;
+                font-size: 14px;
+                margin: 10px;
+            }
+            video {
+
+                margin: 39px 106px 22px 10px;
+                width: 75%;
+            }
+            .text{
+                margin: 17px;
+            }
+            .box-title {
+                margin-right: 10px;
+                width: 97%;
+            }
+            .box-title .title-child {
+                margin: 16px 0px 0px 150px;
+
+            }
+            .box-tabel {
+                width: 93%;
+                padding: 2% 1.44% 2% 3%;
+                margin: 10px 10px 10px 8px;
+            }
+            .box-tabel span:nth-child(2){
+                width: 77%;
+            }
+            .box-tabel span:first-child{
+                margin-left: 2px;
+            }
+            .border{
+                width: 97%;
+                margin: 12px;
+            }
+            .box-comments{
+                margin: 25px;
+            }
+            .box-end {
+                height: 360px;
+                margin: 10px ;
+            }
+            .box-end img{
+                width: 4%;
+                margin-left: 0px;
+                margin-right: 13px;
+            }
+            .user{
+                margin: 13px;
+            }
+            .comments{
+                margin: 10px;
+                height: 200px;
+                width: 80%;
+            }
+            .box-end2 svg{
+                padding-right: 6px;
+                width: 10%;
+            }
+            .comments-user{
+                width: 90%;
+                margin-right: 13px;
+            }
+            .box-comments p {
+                font-size: 17px;
+            }
+        }
+        @media (max-width:768px) {
+            .breadcrumb{
+                direction: rtl;
+            }
+            .title-btn{
+                padding: 0px;
+                border-radius: 6px;
+                font-size: 12px;
+            }
+            .breadcrumb h1{
+                width: 20%;
+                font-size: 21px;
+            }
+            .main-container{
+                padding: 20px 0px ;
+            }
+            .main-description{
+                padding: 0;
+                margin-left: 10px;
+            }
+            .box-list{
+                margin: 0px 0px 40px 5px;
+                padding: 0;
+                width: 98%;
+            }
+            .box-list h2{
+                font-size: 19px;
+                margin: 18px;
+            }
+            .box-list p{
+                padding: 10px;
+                font-size: 14px;
+                margin: 10px;
+            }
+            .video-preview {
+                margin: 20px 44px;
+                width: 88%;
+            }
+            .video-preview img{
+                width: 102%;
+            }
+            .text{
+                margin: 17px;
+            }
+            .box-title {
+                margin-right: 10px;
+                width: 97%;
+            }
+            .box-title .title-child {
+                margin: 16px 0px 0px 150px;
+
+            }
+            .box-tabel {
+                width: 93%;
+                padding: 2% 1.44% 2% 3%;
+                margin: 10px 10px 10px 8px;
+            }
+            .box-tabel span:nth-child(2){
+                width: 77%;
+            }
+            .box-tabel span:first-child{
+                margin-left: 2px;
+            }
+            .border{
+                width: 97%;
+                margin: 12px;
+            }
+            .box-comments{
+                margin: 25px;
+            }
+            .box-end {
+                height: 360px;
+                margin: 10px ;
+            }
+            .box-end img{
+                width: 4%;
+                margin-left: 0px;
+                margin-right: 13px;
+            }
+            .user{
+                margin: 13px;
+            }
+            .comments{
+                margin: 10px;
+                height: 200px;
+                width: 80%;
+            }
+            .box-end2 svg{
+                padding-right: 6px;
+                width: 10%;
+            }
+            .comments-user{
+                width: 90%;
+                margin-right: 13px;
+            }
+            .box-comments p {
+                font-size: 17px;
+            }
+        }
+        @media (max-width:500px) {
+            .breadcrumb{
+                direction: rtl;
+            }
+            .title-btn{
+                padding: 0px;
+                border-radius: 6px;
+                font-size: 12px;
+            }
+            .breadcrumb h1{
+                width: 31%;
+                font-size: 21px;
+            }
+            .main-container{
+                padding: 20px 0px ;
+            }
+            .main-description{
+                padding: 0;
+                margin-left: 10px;
+            }
+            .box-list{
+                margin-left: 4px;
+                padding: 0;
+                width: 98%;
+            }
+            .box-list h2{
+                font-size: 19px;
+                margin: 18px;
+            }
+            .box-list p{
+                padding: 10px;
+                font-size: 14px;
+                margin: 10px;
+            }
+            video{
+                margin: 39px 60px 22px 10px;
+                width: 75%;
+            }
+            .text{
+                margin: 17px;
+            }
+            .box-title {
+                margin-right: 14px;
+                width: 93%;
+            }
+            .box-title .title-child {
+                margin: 16px 0px 0px 150px;
+
+            }
+            .box-tabel {
+                width: 91%;
+                padding: 2% 1.44% 2% 3%;
+                margin: 10px 10px 10px 8px;
+            }
+            .box-tabel span:nth-child(2){
+                width: 77%;
+            }
+            .box-tabel span:first-child{
+                margin-left: 2px;
+            }
+            .border{
+                width: 96%;
+                margin: 12px;
+            }
+            .box-comments{
+                margin: 16px;
+            }
+            .box-end {
+                height: 360px;
+                margin: 10px ;
+            }
+            .box-end img{
+                width: 6%;
+                margin-left: 0px;
+                margin-right: 13px;
+            }
+            .user{
+                margin: 13px;
+            }
+            .comments{
+                margin: 25px;
+                height: 200px;
+                width: 80%;
+            }
+            .box-end2 svg{
+                padding-right: 6px;
+                width: 10%;
+            }
+            .comments-user{
+                width: 90%;
+                margin-right: 13px;
+            }
+            .box-comments p {
+                font-size: 17px;
+            }
+        }
+        @media (max-width:425px) {
+            .breadcrumb{
+                direction: rtl;
+            }
+            .title-btn{
+                padding: 0px;
+                border-radius: 6px;
+                font-size: 12px;
+            }
+            .breadcrumb h1{
+                width: 37%;
+                font-size: 21px;
+            }
+            .main-container{
+                padding: 20px 0px ;
+            }
+            .main-description{
+                padding: 0;
+                margin-left: 10px;
+            }
+            .box-list{
+               margin-left: 7px;
+                padding: 0;
+                width: 96%;
+            }
+            .box-list h2{
+                font-size: 19px;
+                margin: 18px;
+            }
+            .box-list p{
+                padding: 10px;
+                font-size: 14px;
+                margin: 10px;
+            }
+            video{
+                margin: 39px 60px 22px 10px;
+                width: 75%;
+            }
+            .text{
+                margin: 17px;
+            }
+            .box-title {
+                margin-right: 14px;
+                width: 93%;
+            }
+            .box-title .title-child {
+                margin: 16px 0px 0px 150px;
+
+            }
+            .box-tabel {
+                width: 90%;
+                padding: 2% 1.44% 2% 3%;
+                margin: 10px 10px 10px 8px;
+            }
+            .box-tabel span:nth-child(2){
+                width: 77%;
+            }
+            .box-tabel span:first-child{
+                margin-left: 2px;
+            }
+            .border{
+                width: 95%;
+                margin: 12px;
+            }
+            .box-comments{
+                margin: 16px;
+            }
+            .box-end {
+                height: 360px;
+                margin: 10px ;
+            }
+            .box-end img{
+                width: 6%;
+                margin-left: 0px;
+                margin-right: 13px;
+            }
+            .user{
+                margin: 13px;
+            }
+            .comments{
+                margin: 22px;
+                height: 200px;
+                width: 80%;
+            }
+            .box-end2 svg{
+                padding-right: 6px;
+                width: 10%;
+            }
+            .comments-user{
+                width: 94%;
+                margin-right: 11px;
+            }
+            .box-comments p {
+                font-size: 17px;
+            }
+        }
+        @media (max-width:375px) {
+            .breadcrumb{
+                direction: rtl;
+            }
+            .title-btn{
+                padding: 0px;
+                border-radius: 6px;
+                font-size: 12px;
+            }
+            .breadcrumb h1{
+                width: 42%;
+                font-size: 21px;
+            }
+            .main-container{
+                padding: 20px 0px ;
+            }
+            .main-description{
+                padding: 0;
+                margin-left: 10px;
+            }
+            .box-list{
+
+                padding: 0;
+                width: 96%;
+            }
+            .box-list h2{
+                font-size: 19px;
+                margin: 18px;
+            }
+            .box-list p{
+                padding: 10px;
+                font-size: 14px;
+                margin: 10px;
+            }
+            video{
+                margin: 39px 50px 22px 10px;
+                width: 75%;
+            }
+            .text{
+                margin: 17px;
+            }
+            .box-title {
+                margin-left: 15px;
+                width: 94%;
+            }
+            .box-title .title-child {
+                margin: 16px 0px 0px 150px;
+
+            }
+            .box-tabel {
+                width: 91%;
+                padding: 2% 1.44% 2% 3%;
+                margin: 10px 10px 10px 8px;
+            }
+            .box-tabel span:nth-child(2){
+                width: 77%;
+            }
+            .box-tabel span:first-child{
+                margin-left: 2px;
+            }
+            .border{
+                width: 95%;
+                margin: 12px;
+            }
+            .box-comments{
+                margin: 12px;
+            }
+            .box-end {
+                height: 360px;
+                margin: 10px ;
+            }
+            .box-end img{
+                width: 7%;
+                margin-left: 0px;
+                margin-right: 13px;
+            }
+            .user{
+                margin: 13px;
+            }
+            .comments{
+                margin: 16px;
+                height: 200px;
+                width: 80%;
+            }
+            .box-end2 svg{
+                padding-right: 6px;
+                width: 10%;
+            }
+            .comments-user{
+                width: 92%;
+                margin-right: 11px;
+            }
+            .box-comments p {
+                font-size: 17px;
+            }
+        }
+        @media (max-width:320px) {
+            .breadcrumb{
+                direction: rtl;
+            }
+            .title-btn{
+                padding: 0px;
+                border-radius: 6px;
+                font-size: 12px;
+            }
+            .breadcrumb h1{
+                width: 50%;
+                font-size: 21px;
+            }
+            .main-container{
+                padding: 20px 0px ;
+            }
+            .main-description{
+                padding: 0;
+                margin-left: 10px;
+            }
+            .box-list{
+                margin: 17px 7px;
+                width: 95%;
+
+            }
+            .box-list h2{
+                font-size: 19px;
+                margin: 18px;
+            }
+            .box-list p{
+                padding: 10px;
+                font-size: 14px;
+                margin: 10px;
+            }
+            video{
+                margin: 39px 40px 22px 10px;
+                width: 75%;
+            }
+            .text{
+                margin: 17px;
+            }
+            .box-title {
+                margin-right: 10px;
+                width: 94%;
+            }
+            .box-title .title-child {
+                margin: 16px 0px 0px 92px;
+
+            }
+            .box-tabel {
+                width: 90%;
+                padding: 2% 1.44% 2% 3%;
+                margin: 10px 9px 10px 8px;
+            }
+            .box-tabel span:nth-child(2){
+                width: 77%;
+            }
+            .box-tabel span:first-child{
+                margin-left: 2px;
+            }
+            .border{
+                width: 94%;
+                margin: 12px;
+            }
+            .box-comments{
+                margin: 12px;
+            }
+            .box-end {
+                height: 360px;
+                margin: 10px ;
+            }
+            .box-end img{
+                width: 7%;
+                margin-left: 0px;
+                margin-right: 13px;
+            }
+            .user{
+                margin: 13px;
+            }
+            .comments{
+                margin: 11px;
+                height: 200px;
+                width: 80%;
+            }
+            .box-end2 svg{
+                padding-right: 6px;
+                width: 10%;
+            }
+            .comments-user{
+                width: 92%;
+                margin-right: 11px;
+            }
+            .box-comments p {
+                font-size: 17px;
+            }
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="breadcrumb">
+        <div class="breadcrumb-url">
+            <p>اموزش / اموزش HTML</p>
+        </div>
+        <h1 class="title">آموزش HTML</h1>
+        <div class="title-btn">HTMLTutorial</div>
+
+    </div>
+</div>
+    <div class="main-container">
+        <video controls>
+            <source src="ویرایشگرها در HTML.mp4">
+        </video>
+        <div class="box-list">
+            <h2>سوالات متداول</h2>
+            <p>چرا به این دوره نیاز داریم ؟</p>
+            <p>در این دوره چه چیزهایی خواهیم یاد گرفت ؟</p>
+            <p>این دوره برای چه سطحی مناسب است ؟</p>
+            <p>چرا این دوره رایگان است ؟</p>
+        </div>
+        <div class="head">
+            <div>
+                <div class="text">
+                    <p>در عصری ما زندگی میکنیم شاید هیچ شغلی جذاب ترو</p>
+                    <p> پرتقاضاتر از برنامه نویسی پیدا نکنید.تقاضا برای  یاد گیری و اموزش</p>
+                    <p>برنامه نویسی به نسبت بیشتر حوزه  های کاری زیاد بوده و از طرفی دیگر شرکت های بسیار زیادی  به وجود امده اند که همگی  فرصت  های شغلی جدیدی رابرای برنام</p>
+                    <p>نویسان  بوجود اورده اند</p>
+                    <p>دلایل بسیار وجود دارد که باعث می شود حوز کاری برنام نویسی جذاب وایده ال باشد;موقعیت های کاری  متنوع در سراسر دنیا امکان رسیدن به سطح مناسبی از</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="box-title">
+        <p class="title-child">درس ها</p>
+        <p>متن</p>
+        <p>مثال</p>
+        <p>ازمون</p>
+        <p>ویدیو</p>
+    </div>
+ <div class="box-tabel">
+    <span>1</span>
+    <span>اشنایی  با HTML</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div class="box-tabel">
+    <span>2</span>
+    <span>ویرایشگرهای درHTML</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div class="box-tabel">
+    <span>3</span>
+    <span>المان ها درHMLI</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div class="box-tabel">
+    <span>4</span>
+    <span>ساختارHMLI</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div class="box-tabel">
+    <span>5</span>
+    <span>پاراگراف درHMLI</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div class="box-tabel">
+    <span>6</span>
+    <span>عنوان هادرHMLI</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div class="box-tabel">
+    <span>7</span>
+    <span>کامنت گذاری درHMLI</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div class="box-tabel">
+    <span>8</span>
+    <span>تگ های متن درHMLI</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div class="box-tabel">
+    <span>9</span>
+    <span>ویژگی هادرHMLI</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div class="box-tabel">
+    <span>10</span>
+    <span>تگ img درHMLI</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div class="box-tabel">
+    <span>11</span>
+    <span>تگ a درHMLI</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div class="box-tabel">
+    <span>12</span>
+    <span>لیست هادرHMLI</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div class="box-tabel">
+    <span>13</span>
+    <span>جدول هادرHMLI</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div class="box-tabel">
+    <span>14</span>
+    <span>کتیشن هادرHMLI</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div class="box-tabel">
+    <span>15</span>
+    <span>نحوه نمایش دادن درHMLI</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div class="box-tabel">
+    <span>16</span>
+    <span>تگ های DivوspanدرHMLI</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div class="box-tabel">
+    <span>17</span>
+    <span>تگ IframeدرHMLI</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div class="box-tabel">
+    <span>18</span>
+    <span>تگ های معنایی درHMLI</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div class="box-tabel">
+    <span>19</span>
+    <span>تگ HeadدرHMLI</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div style="border: none;" class="box-tabel">
+    <span>20</span>
+    <span>فرم ها</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div class="box-tabel">
+    <span>20/1</span>
+    <span>فرم ها درHMLI</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div class="box-tabel">
+    <span>20/2</span>
+    <span>ویژگی های فرم درHMLI</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div class="box-tabel">
+    <span>20/3</span>
+    <span>المان های فرم درHMLI</span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<br> <br>
+    <div class="border">
+    </div>
+    <br>
+    <div class="box-comments">
+        <p>نظرات</p>
+
+        <div class="box-end">
+            <img src="logo.svg" alt="img">
+            <input class="user" type="text" placeholder="نام کاربری">
+                <textarea class="comments" cols="15" rows="10"> نظر خود را بنویسید...</textarea>
+        </div>
+        <div class="box-end2">
+            <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 2000 2000" style="enable-background:new 0 0 2000 2000;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#fff;}
+</style>
+<rect x="625.89" y="1940.35" class="st0" width="59.65" height="59.65"/>
+<rect x="1194.31" y="1739.6" class="st0" width="59.65" height="59.65"/>
+<rect x="1150.68" y="1940.35" class="st0" width="181.16" height="59.65"/>
+<polygon class="st0" points="1480.24,466.74 1480.24,1145.23 1451.2,1145.23 1451.2,1174.27 1422.18,1174.27 1422.18,1203.3 
+	1393.14,1203.3 1393.14,1232.33 1364.11,1232.33 1364.11,1261.36 1335.08,1261.36 1335.02,1290.37 1305.92,1290.36 1305.92,1319.55 
+	1127.35,1319.55 1127.35,2000 715.88,2000 715.88,1940.35 832.37,1940.35 832.37,1352.26 626.25,1352.26 626.25,1322.68 
+	596.68,1322.68 596.68,1293.11 567.1,1293.11 567.1,1263.53 537.53,1263.53 537.53,1233.96 507.96,1233.96 507.96,1204.38 
+	478.38,1204.38 478.38,527.39 507.28,527.39 507.28,498.49 656.34,498.49 656.34,527.39 685.25,527.39 685.25,1141.35 
+	832.37,1141.35 832.37,29.95 862.32,29.95 862.32,0 1097.41,0 1097.41,29.95 1127.35,29.95 1127.35,1141.35 1244.3,1141.35 
+	1244.3,466.74 1273.2,466.74 1273.2,437.85 1451.34,437.85 1451.34,466.74 "/>
+</svg>
+    <p style="
+    font-size: 25px;
+    padding-right: 10px;">ادمین</p>
+        </div>
+        <div class="comments-user">
+            <p class="comments-user1"> دوره اموزش فتوشاپ گرافیک سراشرکت کردم بسیار جامع و کامل بود و همچنین یک بخشش پروژه محور بود که خیلی تونست به من  کمک کنه من حتما این سایت رو پیشنهاد میدم</p>
+        </div>
+        <br>
+        <div class="box-end2">
+            <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 2000 2000" style="enable-background:new 0 0 2000 2000;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#fff;}
+</style>
+<rect x="625.89" y="1940.35" class="st0" width="59.65" height="59.65"/>
+<rect x="1194.31" y="1739.6" class="st0" width="59.65" height="59.65"/>
+<rect x="1150.68" y="1940.35" class="st0" width="181.16" height="59.65"/>
+<polygon class="st0" points="1480.24,466.74 1480.24,1145.23 1451.2,1145.23 1451.2,1174.27 1422.18,1174.27 1422.18,1203.3 
+	1393.14,1203.3 1393.14,1232.33 1364.11,1232.33 1364.11,1261.36 1335.08,1261.36 1335.02,1290.37 1305.92,1290.36 1305.92,1319.55 
+	1127.35,1319.55 1127.35,2000 715.88,2000 715.88,1940.35 832.37,1940.35 832.37,1352.26 626.25,1352.26 626.25,1322.68 
+	596.68,1322.68 596.68,1293.11 567.1,1293.11 567.1,1263.53 537.53,1263.53 537.53,1233.96 507.96,1233.96 507.96,1204.38 
+	478.38,1204.38 478.38,527.39 507.28,527.39 507.28,498.49 656.34,498.49 656.34,527.39 685.25,527.39 685.25,1141.35 
+	832.37,1141.35 832.37,29.95 862.32,29.95 862.32,0 1097.41,0 1097.41,29.95 1127.35,29.95 1127.35,1141.35 1244.3,1141.35 
+	1244.3,466.74 1273.2,466.74 1273.2,437.85 1451.34,437.85 1451.34,466.74 "/>
+</svg>
+    <p style="
+    font-size: 25px;
+    padding-right: 10px;">ادمین</p>
+        </div>
+        <div class="comments-user">
+            <p  class="comments-user1"> دوره اموزش فتوشاپ گرافیک سراشرکت کردم بسیار جامع و کامل بود و همچنین یک بخشش پروژه محور بود که خیلی تونست به من  کمک کنه من حتما این سایت رو پیشنهاد میدم</p>
+        </div>
+
+    </div>
+</body>
+</html>
